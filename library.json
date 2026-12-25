@@ -1,0 +1,20 @@
+{
+    "name": "SayHello",
+    "version": "1.0.4",
+    "description": "Library creation demo",
+    "keywords": "How To, PlatformIO Library",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/GrekMek/Projektstruktur.git"
+    },
+    "authors": [
+        {
+            "name": "George Dris",
+            "email": "georgios.dris@gmail.com",
+            "maintainer": true
+        }
+    ],
+    "license": "MIT",
+    "frameworks": "arduino",
+    "platforms": "*"
+}
